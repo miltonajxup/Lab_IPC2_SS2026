@@ -1,0 +1,2000 @@
+ng new angular-prueba
+cd
+sudo apt install git
+git --version
+cd Pruebas/
+./angular-prueba
+cd angular-prueba
+ng serve
+clear
+cd
+top
+upowre -e
+upower -e
+upower -i /org/freedesktop/UPower/devices/battery_BAT0
+powerprofilesctl get
+lspci | grep -i vga
+sudo powertop
+nvidia-smi
+sudo powertop
+lspci | grep -i vga
+powerprofilesctl get
+upower -i /org/freedesktop/UPower/devices/battery_BAT0
+powerprofilesctl
+top
+nvidia-smi
+powertop --version
+sudo apt install powertop
+powertop --version
+sudo powertop
+sudo apt update
+sudo apt upgrade
+nvidia-smi
+uname -r
+ubuntu-drivers devices
+lspci | grep -Ei "vga|3d|display"
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+lsmod | grep nvidia
+modinfo nvidia | head
+dkms status
+dpkg -l | grep linux-image
+uname -r
+watch -n 5 "upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate"
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 5 "upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate"
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+dpkg --list | grep linux-image
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+cd
+clear
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+clear
+mysql -u Milton -p
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git --version
+clear
+cd NetBeansProjects/Practica1SS2026/
+touch DB_Practica1_SS2026.sql
+cd
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git --version
+git config --global user.name "miltonajxup"
+git config --global user.email "miltonajxup202330209@cunoc.edu.gt"
+git config --list
+ssh-keygen -t ed25519 -c "miltonajxup202330209@cunoc.edu.gt"
+ssh-keygen -t ed25519 -C "miltonajxup202330209@cunoc.edu.gt"
+eval "$(ssh-agent -s)"
+ssg-add ~/.ssh/id_ed25519
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+git@github.com:miltonajxup/Lab_IPC2_SS2026.git
+cd ~/Lab_IPC2_2026/
+cd
+git clone git@github.com:miltonajxup/Lab_IPC2_SS2026.git
+cd Lab_IPC2_SS2026/
+git remote -v
+git status
+git add .
+git status
+git commit -m "Se añade el Script sql para la base de datos y parte de la interfaz"
+git puch
+git push
+code Practica1SS2026/DB_Practica1_SS2026.sql 
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+uname -r
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+clear
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milto -p
+mysql -u Milton -p
+cd
+cd Lab_IPC2_SS2026/Practica1SS2026/
+git status
+git add .
+git status
+git commit "Se agrega el manejo de los botones del mesero y cambios en la base de datos" 
+git commit -m "Se agrega el manejo de los botones del mesero y cambios en la base de datos" 
+git push
+mysql -u Milton -p
+git status
+git add .
+git status
+git commit -m "Se agregaron modificaciones del Script sql e interfar para Ordenar"
+git push
+mysql -u Milton -p
+git -- version
+git --version
+cd
+cd Proyectos U
+cd /Proyectos U
+cd Proyectos\ U/
+git clone https://github.com/miltonajxup/practica-git.git
+cd 
+mysql -u Milton -p
+cd
+cd Lab_IPC2_SS2026/Practica1SS2026/
+git status
+git add .
+git status
+git commit -m "Agrega los cambios del mesero para pagar y actualizar la base de datos"
+git push
+git status
+git add .
+git commit -m "Se agrego la visualizacion del inventario"
+git status
+mysql -u Milto -p
+mysql -u Milton -p
+ssh-keygen -t rsa -b 4096 -C
+ssh-keygen
+eval"$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+ssh-add `/.ssh/id_rsa
+ssh-add ~/.ssh/id_rsa
+source ~/.bashrc
+clear
+cd Lab_IPC2_SS2026
+ls -ls
+ls -la
+git config --global user.name "miltonajxup"
+git config --global user.email miltonajxup202330209@cunoc.edu.gt
+git config --global pull.rebase false
+git config --list
+clear
+git status
+clear
+nano
+nano archivo.txt
+git status
+clear
+git push
+git status
+mysql -u Milton -p
+git add .
+git status
+git commit -m "Se agrega la forma de pagar al personal"
+git status
+git push
+git status
+cd Pruebas/angular-prueba/
+ng serve -o
+cd
+cd Pruebas/
+cd angular-prueba/
+code .
+git add .
+git commit -m "Se corrigió el flujo del guardado de los datos al generar y pagar una cuenta"
+git push
+git status
+git add .
+git commit -m "Se agregan opciones de manipulacion de los empleados, crear y deshabilitar"
+git push
+git status
+git add .
+git commit -m "Se corrigió un error al generar los detalles de cuenta"
+git push
+mysql -u Milton -p
+cd
+cd Pruebas/angular-prueba/
+code .
+ng serve -o
+git status
+git add .
+git commit -m "Se agregan los reportes y opciones de exportacion"
+git push
+git add .
+git commit -m "Se agrego la descarga del menu"
+cd Practica1SS2026/target/
+java -jar Practica1SS2026-1.0-SNAPSHOT.jar
+java -jar Practica1SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd
+cd Lab_IPC2_SS2026
+git status
+git add .
+git commit -m "Se agregó la adicion de imagenes a la interfaz de usuario"
+git push
+cds
+cd
+git clone git@github.com:miltonajxup/Lab_Lenguajes_SS2026.git
+git status
+git add .
+git status
+git commit -m "Se agrega la documentacion y se corrigió un error al cambiar de ventanas"
+git push
+git push origin main 
+ssh-keygen
+ls -la
+git satus
+git satatus
+git status
+cd status
+git status
+git add .
+git commit -m "archivo"
+git status
+nano archivo2.txt
+git status
+git add archivo2.txt
+git status
+git commit -m "Archivo2"
+git status
+nano archivo2.txt
+git status
+git add archivo2.txt
+git status
+git commit -am "enmieda de archivo"
+git status
+nano archivo2.txt
+nano archivo3.txt
+git add archivo.txt
+git add archivo3.txt
+git add archivo2.txt
+git commit -m "commit 3"
+git status
+git reset HEAD~
+git status
+git reset HEAD~
+git status
+git reset HEAD~
+git status
+git reset HEAD~
+git status
+cd Lab_Lenguajes_SS2026/
+git status
+cd Practica1_Lenguajes_SS2026/
+git status
+cd src/main/java
+git status
+git add Tokens
+git status
+git commit -m "Se agregan los tokens preliminares junto a los caracteres preliminares"
+git status
+git push main origin
+git push origin main
+cd
+cd Descargas/
+none lenguajes.txt
+nano lenguajes.txt
+git stash
+git stash list
+git stach pop
+
+nano lenguajes.txt 
+cd 
+git clone git@github.com:miltonajxup/practica-git.git
+cd practica-git/
+nano archivo.txt
+git git add archivo.txt
+git commit -m "archivo"
+git push
+git push origin main
+git status
+git add .
+git push origin main
+git status
+git add .
+git commit "archivo"
+git commit -m "archivo"
+git push originmain
+git push origin main
+git status
+nano archivo.txt 
+git stash
+git stash list
+nano archivo.txt 
+git add archivo.txt
+git commit -m "cambios"
+git push origin main
+git stash pop
+git status 
+cd
+git clone git@github.com:jgranadosiastic/IPC2_2026.git
+cd IPC2_2026/
+git status
+git git pull
+git pull
+cd 
+cd Lab_Lenguajes_SS2026/Practica1_Lenguajes_SS2026
+git status
+git stash list
+cd
+cd Descargas/
+nano lenguajes.txt 
+git status
+git add src/main/java/Analizador/Analizador.java
+git add src/main/java/Analizador/AnalizarDirectivas.java
+git add src/main/java/Archivos
+git add src/main/java/Tokens/CaracteresToken.java
+git status
+git add src/main/java/com
+git status
+git restore --staged src/main/java/Analizador/AnalizarDirectivas.java
+git status
+git commit -m "Se agrege el reconocimiento de Directivas"
+git push origin main
+git status
+cd
+cd Pruebas/angular-prueba/
+code .
+mysql -u Milton -p
+exit
+cd
+nano lenguajes.txt 
+git status
+git add .
+git status
+git commit -m "Se agregaró una mas informacion visual para el usuario y el manual Técnico"
+git push origin main
+git status
+nano lenguajes.txt 
+git add .
+dit status
+git status
+cd
+cd Lab_IPC2_SS2026/Practica1SS2026/target
+java -jar Practica1SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+clear
+cd
+clear
+cd Lab_IPC2_SS2026/Practica1SS2026/target
+java -jar Practica1SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+mysql -u Milton -p
+cd
+cd Descargas/
+nano lenguajes.txt 
+CD
+ced
+cd
+cd Lab_Lenguajes_SS2026/
+git status
+git add .
+git status
+git restore --staged Practica1_Lenguajes_SS2026/src/main/java/AnalizadorPromtzal/PalabrasReservadas/AnalizadorTokensAgente.java 
+git status
+git commit -m "Se agrega el reconociminento de token y de una variable valida hasta AGENTE"
+git push
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+c
+cd
+cd Pruebas/angular-prueba/
+ng serve
+git status
+git add .
+git status
+git restore --staged Practica1_Lenguajes_SS2026/src/main/java/AnalizadorPromtzal/PalabrasReservadas/Agente/
+git status
+git commit -m "Se agregó la recoleccion de tokens y errores"
+git push origin main
+git status
+git add .
+git status
+git restore --staged Practica1_Lenguajes_SS2026/reportes/
+git status
+git restore --staged Practica1_Lenguajes_SS2026/src/main/java/Archivos/Reporte/
+git status
+git restore --staged Practica1_Lenguajes_SS2026/src/main/java/com/mycompany/practica1_lenguajes_ss2026/Inicializador.java 
+git status
+git commit -m "Se reestructuró el diseño para que solo reconozca tokens"
+git push origin main
+git status
+git add .
+git commit -m "Se agrega la exportacion de reportes"
+git push origin main 
+git status
+cd Practica1_Lenguajes_SS2026/target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+nano lenguajes.txt 
+../
+cd ../
+git status
+git add .
+git commit -m "Se agregó la impresion en consola"
+git push origin main
+git status
+cd Practica1_Lenguajes_SS2026/target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+../../
+cd ../../
+git status
+git add .
+git commit -m "Se agregó el reconocimiento de comentarios y de Numeros"
+git push origin main
+nano archivo.pz
+nano numeros.pz
+nano archivo.pz
+nano numeros.pz
+nano archivo.pz
+nano pruebas.pz
+nano numeros.pz
+cd Practica1_Lenguajes_SS2026/target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+cd target
+cd ../
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+nano numeros.px
+nano numeros.pz
+nano practica.pz
+cd ../../
+git status
+git add .
+git commit -m "Se solucionó un error al analizar los numeros"
+git push origin main
+git status
+git add .
+git commit -m "Se agregan archivos de prueba para el programa"
+git push origin main
+nano numeros.pz
+cd target
+cd Practica1_Lenguajes_SS2026/target/
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+CD
+cd
+java -jar JFLAP7.1.jar 
+cd
+cd Pruebas/angular-prueba/
+code .
+cd
+clear
+sudo apt update
+sudo apt install hidamari
+sudo apt install flatpak
+flatpak install flathub io.github.jeffshee.Hidamari
+sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub io.github.jeffshee.Hidamari
+;61R
+flatpak run io.github.jeffshee.Hidamari
+flatpak run io.github.jeffshee.Hidamari --disable-gpu
+flatpak run io.github.jeffshee.Hidamari
+flatpak run io.github.jeffshee.Hidamari --disable-gpu
+ffmpeg -i ~/Descargas/fondo.gif -vf "scale=1920:-2:flags=lanczos" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -movflags +faststart ~/Descargas/fondoGF.mp4
+flatpak run io.github.jeffshee.Hidamari
+flatpak run io.github.jeffshee.Hidamari --disable-gpu
+sudo apt install ffmpeg
+ffmpeg -i ~/Descargas/fondo.gif -vf "scale=1920:-2:flags=lanczos" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -movflags +faststart ~/Descargas/fondoGF.mp4
+ffmpeg -i ~/Descargas/fondoGF.gif -vf "scale=1920:-2:flags=lanczos" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -movflags +faststart ~/Descargas/fondoGF.mp4
+ffmpeg -i ~/Descargas/fondoGF.mp4 -vf "scale=1920:-2:flags=lanczos" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -movflags +faststart ~/Descargas/fondoGF.mp4
+ffprobe ~/Descargas/fondoGF.mp4
+ffmpeg -i ~/Descargas/fondoGF.mp4 -map 0:v:0 -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -movflags +faststart ~/Descargas/fondo_hidamari.mp4
+flatpak run io.github.jeffshee.Hidamari
+clear
+cd
+Lab_IPC2_SS2026/
+cd Lab_IPC2_SS2026/
+git status
+cd Proyecto1SS2026/Documentacion/
+touch DB_Proyecto1_SS2026.sql
+code DB_Proyecto1_SS2026.sql
+cd --/
+cd ../
+git show -s --format--fuller <commit>
+git show -s --format=fuller <commit>
+git log --format="%h %ad %an %s" --date=iso
+git status
+cd Proyecto1SS2026/
+git status
+git add Documentacion
+git status
+git commit -m "Se agrega la version preliminar de la base de datos"
+git status
+git push origin main
+mysql -u Milton -p
+cd ../
+cd cd
+cd
+cd Lab_Lenguajes_SS2026/
+git status
+git status
+git add Documentacion
+git status
+git commit -m "Se agrega la version Preliminar de la base de datos"
+git status
+git push
+git reset --hard HEAD~1
+git push --force
+git status
+git checkout --ours Documentacion
+git add Documentacion
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Modelos/DataBase
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Modelos
+git status
+java -jar JFLAP7.1.jar 
+git status
+cd
+cd Lab_Lenguajes_SS2026/Practica1_Lenguajes_SS2026/
+git status
+git add .
+git status
+git restore --staged src/main/java/Frontent/
+git status
+git restore --staged src/main/java/Backend/
+git status
+git restore --staged src/main/java/Excepciones/
+git status
+git commit -m "Se reestructuró ligeramente el alfabeto"
+git push origin main
+git status
+git add .
+git status
+git add .
+git commit -m "Se agregó el editor de archivos .pz"
+git push origin main
+java -jar JFLAP7.1.jar 
+sudo apt install graphviz
+dot -v
+dot -V
+cd Descargas/
+nano Prueba.dot
+dot -Tpng Prueba.dot -o Prueba.png
+nano Prueba.dot
+dot -Tpng Prueba.dot -o Prueba.png
+nano Prueba.dot
+dot -Tpng Prueba.dot -o Prueba.png
+nano Prueba.dot
+dot -Tpng Prueba.dot -o Prueba.png
+nano Prueba.dot
+dot -Tpng Prueba.dot -o Prueba.png
+nano Prueba.dot
+nano archivo.pz 
+java -version
+tomcat --version
+catalina version
+dot -Tpng automata1.dot -o automata1.png
+cd Archivos_Generados/
+dot -Tpng automata1.dot -o automata1.png
+git status
+git add src/main/java/Automata/
+git status
+git commit -m "Se agregan clases para manejar el Automata"
+git push
+dot -Tpng automata1.dot -o automata2.png
+dot -Tpng automata2.dot -o automata2.png
+cd
+dot -Tpng /home/milton/Descargas/Archivos_Generados/automata1.dot -o /home/milton/Descargas/automata1.png
+dot -Tpng /home/milton/Descargas/Archivos_Generados/automata1.dot -o /home/milton/Descargas/1automata.png
+dot -Tpng automata1.dot -o automata1.png
+dot -V
+cd ../
+cd Proyecto1SS2026/
+git status
+git add src/main/java/com/milton/proyecto1ss2026/Modelos/
+git status
+git commit -m "Se agregan los modelos que seran utilizados por la aplicacion"
+git push origin main
+cd Pruebas/angular-prueba/
+ng serve
+cd
+git status
+git add src/main/java/Lenguaje/ColeccionTokens.java -> src/main/java/DatosReporte/ColeccionTokens.java
+git add src/main/java/Lenguaje/ColeccionTokens.java
+git add src/main/java/Lenguaje
+git add src/main/java/DatosReporte/
+git add src/main/java/DatosReporte/Errores/
+git add src/main/java/Frontent/
+git status
+git add nullreportes_practica1_1.html 
+git add src/main/java/Backend
+git add src/main/java/Excepciones/
+git status
+git restore --staged src/main/java/DatosReporte
+git status
+git commit -m "Se agrego el reconociento de las cadenas String en los automatas"
+git status
+git commit --amend -m "Ademas de agregar la visualizacion de los reportes en la UI"
+git push origin main
+git add .
+git commit -m "Se agregaron puntos para reconocer el automata al momento de leer el archivo"
+git origin push
+git push origin main
+dot -Tpng automata1.dot -o automata1.png
+cd IPC2_2026/
+git pull
+cd
+mysql -u Milton -p
+ps aux | grep -i netbeans
+pgrep -af netbeans
+pkill -f netbeans
+mvn dependency:tree
+msysql -u Milton -p
+mysql -u Milton -p
+java -jar JFLAP7.1.jar 
+git status;
+cd IPC2_2026/
+git pull
+cd
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Modelos
+git add src/main/java/com/mycompany/proyecto1ss2026/DAOs
+git add src/main/java/com/mycompany/proyecto1ss2026/ConeccionBaseDatos
+git add src/main/java/com/mycompany/proyecto1ss2026/Constantes/
+git add src/main/java/com/mycompany/proyecto1ss2026/Exeptions
+git commit -m "Se agregan los Data Acess Object para la manipulacion de los datos de la base de datos"
+git push origin main
+git status
+mysql -u Milton -p
+mysql -u Milto -p
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Exeptions/
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioSucursal.java 
+git add src/main/webapp/index.jsp 
+git add src/main/webapp/META-INF/
+git add src/main/webapp/WEB-INF/
+git add src/main/webapp/administrador/sucursal/
+git commit -m "Se agregan las opciones de una sucursal"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioBus.java 
+git add src/main/webapp/administrador/bus/
+git status
+git commit -m "Se gregan las opciones de bus"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/DAOs/
+git add src/main/java/com/mycompany/proyecto1ss2026/Modelos/
+git commit -m "Se actuailzaron unos DAOs y unos Modelos"
+git push origin main
+chmod +x catalina.sh
+ls -l catalina.sh
+chmod +x *.sh
+ls -l catalina.sh
+cd
+ps aux | grep tomcat
+kil PID
+kill PID
+ps aux | grep tomcat
+kill 14155
+ps aux | grep tomcat
+sudo lsog -i :8005
+sudo lsof -i :8005
+kill 10906
+sudo lsof -i :8005
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/DAOs/
+git add src/main/java/com/mycompany/proyecto1ss2026/Modelos/
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioChofer.java 
+git add src/main/webapp/administrador/bus
+git add src/main/webapp/administrador/c
+git commit -m "Se agregan opciones del chofer y se actualizan los buses, modelos y daos"
+git push origin main
+git add src/main/java/com/mycompany/proyecto1ss2026/Constantes/
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioBus.java 
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioLogin.java 
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioRuta.java 
+git add src/main/webapp/administrador/ruta/
+git add src/main/webapp/administrador/horario/
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioHorario.java 
+git add src/main/webapp/error-log.jsp 
+git commit -m "Se agregan las opciones de rutas y sus horarios"
+git push origin main
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+mysql -u Milton -p
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+mysql -u Milton -p
+mysql -u Milton -p 1
+mysql -u Milton -p 
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Modelos/
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/DAOs/
+git status
+git commit -m "Se agregan opciones para el control del Viaje"
+git push origin main
+git status
+git add .
+git commit -m "Se agregan la opcion de comprar un viaje junto a cambios menores de la parte visual"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto1ss2026/Controlador/UsuarioController.java
+git add src/main/java/com/mycompany/proyecto1ss2026/DAOs/UsuarioDAO.java
+git add src/main/java/com/mycompany/proyecto1ss2026/Servicios/ServicioUsuario.java
+git status
+mysql -u Milton -p
+git add .
+git status
+git commit -m "Se agregan los reportes"
+git push origin main
+git status
+git add .
+git status
+git restore --staged src/main/webapp/mvc/usuario/viaje/crear-viaje-privado.jsp
+git status
+git commit -m "Se agrega el la opcion de gastos de taller y la documentacion"
+git push origin main
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+git status
+git add .
+git status
+git restore --staged src/main/webapp/mvc/administrador/mapas/mapa-rutas.jsp
+git status
+git commit -m "Se agrega la propuesta de viaje y la exportacion de los reportes a formato html"
+git push origin main
+git status
+git add .
+git commit -m "Se agrega la opcion del mapa sin terminar"
+git push origin main 
+git status
+git add .
+git commit -m "Se agrega el manual Técnico"
+git push origin main
+cd Lab_Lenguajes_SS2026/Practica1_Lenguajes_SS2026/
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd ../
+git status
+git add .
+git status "Se agregó la vista de estadisticas, reconocimiento de las cadenas para el automata y correcciones de errores"
+git commit "Se agregó la vista de estadisticas, reconocimiento de las cadenas para el automata y correcciones de errores"
+git push origin main
+git commit -m "Se agregó la vista de estadisticas, reconocimiento de las cadenas para el automata y correcciones de errores"
+git push origin main
+git status
+sudo apt update
+sudo apt upgrade
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+cd target
+java -jar Practica1_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+mysql -u Milton -p
+cd ../
+cd Proyecto2_IPC2_SS2026/
+cd Documentacion/
+touch DB_Proyecto2_SS2026.sql
+mysql -u Milton -p
+upower -e
+lsusb
+ls -l /sys/class/power_supply/
+cd ../
+git status
+git log
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git log
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+java -jar JFLAP7.1.jar 
+node --version
+nvm --version
+nvm  list
+nvm current
+nvm use v22
+nvm install v22
+nvm current
+node --version
+npm --version
+nvm list
+$ npm install -g @angular/cli
+ng version
+node --version
+ng version
+ng update @angular/core@18 @angular/cli@20
+ng update @angular/core@20 @angular/cli@20
+npm install @angular/core@20 @angular/cli@20
+ng version
+cd Pruebas/
+ng new practica
+ng serve 
+cd practica/
+ng serve
+git status
+git add ../.gitignore
+git status
+git add Documentacion/Casos\ de\ Uso\ Expandidos\ Proyecto\ 2.pdf 
+git status
+git push origin main
+git restore --staged ../.gitignore
+git status
+git commit -m "Se agrega la documentación de Casos de Uso Expandidos Para el Proyecto 2"
+git push origin main
+git status
+git add Documentacion/Casos\ de\ Uso\ Expandidos\ Proyecto\ 2.pdf 
+git status
+git commit -m "Se agrega la documentación de Casos de Uso Expandidos Para el Proyecto 2"
+git push origin main
+cd 
+cd IPC2_2026/
+git status
+git pull
+nano prueba.txt
+cd
+cd descargas
+cd Descargas
+java -jar jflex-full-1.9.1.jar 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java
+java PrimerEjemplo.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex
+java PrimerEjemplo.java prueba.txt 
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+nano lenguaje.jflex 
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git status
+git status
+git add ../.gitignore 
+git status
+ng new Frontent_Proyecto2
+ng g new Frontent_Proyecto2
+ng new Frontent_Proyecto2
+npx ng version
+ng new Frontent_Proyecto2
+npx ng version
+ng new Frontent_Proyecto2
+sudo apt install ng-common
+ng new Frontent_Proyecto2
+cd
+ng new Fron
+node -v
+npm -v
+nvm install v22
+nvm --version
+node --versin
+node --version
+ng --version
+ng new Fron
+ng --version
+node --version
+sudo apt update
+sudo apt upgrade
+ng version
+sudo apt revome ng-common
+ng version
+hash -r
+which ng
+echo $PATH
+echo $NVM_BIN
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+javac ejecicioFlex.java 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+javac ejecicioFlex.java 
+java ejecicioFlex.java 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.ja
+javac ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguaje.jflex 
+java PrimerEjemplo.java prueba.txt 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex 
+java ejecicioFlex.java prueba.txt 
+ng new Fro
+cd
+cd Lab_IPC2_SS2026/
+cd Proyecto2_IPC2_SS2026/
+ng new Frontent_Proyecto2
+which ng
+ng version
+sudo apt remove ng-common
+ng version
+ng new Frontend_Proyecto2
+ng version
+hash -r
+which ng
+ng version
+echo $PATH
+type -a ng
+echo $NVM_BIN
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+ng new Frontend
+ng new Prueba
+ng version
+ng --version
+npm --version
+nvm --version
+vpm --version
+npm --version
+ng --version
+ng version
+ng new Frontend_Proyecto2
+ng version
+node --version
+ng version
+node --version
+npm --version
+npm install @angular/core@20 @angular/cli@20
+nvm install v22
+nvm --version
+node --version
+angular --version
+ng --version
+nvm current
+ng --version
+mysql -u Milton -p
+cd Frontend/
+ng new Interfaz de Usuario
+nvm --version
+npm --version
+nvm current
+nvm install v22
+cd ../
+ng new Frontend Proyecto2
+ng new Frontend_Proyecto2
+cd Frontend_Proyecto2/
+code .
+cd ../
+git add
+git status
+git add Documentacion/
+git status
+git commit -m "Se agrega el script de la base de datos junto con su diagrama entidad-relacion"
+git push origin main
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+cd
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git status
+git add ../.gitignore 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/SuperAdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/AñoLectivoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/AdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/GrupoAcademicoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CurriculoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CursoMaestroRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CursoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CursoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarrerasDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CarreraDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CursoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/ColegiaturaEstudiante.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/EmpleadoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/EstudianteDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/LibroDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/UsuarioDB.java 
+git commitn -m "Se agregan los DAOs de los administradores"
+git commit -m "Se agregan los DAOs de los administradores"
+git push origin main
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+cd Descargas/
+nano lenguajeflex.flex
+nano lenguajeflex.jflex
+nano lenguaje2.jflex
+cd 
+cd Descargas/
+clear
+java -jar jflex-full-1.9.1.jar lenguajeflex.jflex
+javac EjercicioFlex.java prueba.txt
+java EjercicioFlex.java prueba.txt
+java EjecicioFlex.java prueba.txt 
+mysql -u Milton -p
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git stutus
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/SuperAdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioSuperAdmin.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/SuperAdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioSuperAdmin.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/Controllers/SuperAdminController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/JakartaRestConfiguration.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/AñoLectivoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/GradoRequest.java 
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/JakartaRestConfiguration.java 
+git status
+git commit -m "Se completan las opciones de los super administradores"
+git push origin main
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/SuperAdminController.java 
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/CicloEscolar.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/SuperAdminController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/EmpleadoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/UsuarioDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEmpleado.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/EmpleadoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/UsuarioRequest.java 
+git status
+git commit -m "Se agregan las opciones para el manejo de empleados"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/LimitePagina.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEmpleado.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/LimitePagina.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/ArmarCurso.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CursoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCurso.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CursoController.java 
+git status
+git commit -m "Se agregan opciones de administrador para los cursos"
+git push origin main
+git status
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCurso.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEmpleado.java 
+git status
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CarreraController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCarrera.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CarreraRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CarreraDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/GradoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarreraDAO.java 
+git commit -m "Se agregan las opciones para manejar las carreras"
+git push origin main
+git status
+mysql -u Milton -p
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CarreraController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/GrupoAcademicoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/GrupoAcademicoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CurriculoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/GrupoAcademicoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/GrupoAcademicoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CurriculoRequest.java 
+git commit -m "Se agregan las opciones de para el manejo de los grados"
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/GrupoAcademicoController.java 
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/GrupoAcademicoController.java 
+git commit --amend
+git status
+git commit --amend
+git push origin main
+git status
+mysql -u 
+mysql -u Milton -p
+sudo apt update
+sudo apt upgrade
+df -h
+sudo du -xhd1 / 2>/dev/null | sort -h
+sudo apt clean
+df -h
+lsblk -o NAME,SIZE,FSTYPE,FSAVAIL,FSUSE%,MOUNTPOINTS
+sudo parted -l
+sudo du -xhd1 /var 2>/dev/null | sort -h
+sudo journalctl --disk-usage
+sudo du -sh /var/lib/snapd/snaps /var/cache/apt/archives /var/log /var/lib/docker /var/lib/containerd 2>/dev/null
+snap list --all
+sudo du -xhd1 /var/lib 2>/dev/null | sort -h
+snap list --all | awk '$NF ~ /desactivado/ {print $1, $3}' | while read nombre revision; do     sudo snap remove "$nombre" --revision="$revision"; done
+df -h /
+flatpak list --app
+flatpak uninstall --unused
+df -h
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/EmpleadoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/AdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/AdministradorController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioAdministrador.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/PagoEmpleadoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/ArmarBoletaPago.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/BoletaPagoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/Mes.java 
+git commit -m "Se agregan opciones generales de un administrador (generar pagos, generar boletas de pago y asignar maestros a los cursos)"
+git push orign main
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/GrupoAcademicoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CarreraController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/EmpleadoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEmpleado.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarreraDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioAdministrador.java 
+git commit -m "Se agregan validaciones extras al momento de crear opciones del administrador"
+git push origin main
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCarrera.java 
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+mysql -u Milto -p
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/GradoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CarreraController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarreraDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCarrera.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarreraDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCarrera.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CarreraController.java 
+git commit -m "Se agregan la obtencion de grados"
+git push origin main
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/InscripcionController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioInscripcion.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/InscripcionDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/InscripcionRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/InscripcionDB.java 
+git commit -m "Se agregan las opciones de Inscripcion para los estudiantes"
+git push origin main
+df -h
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/LibroController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioLibro.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/LibroDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/LibroRequest.java 
+git add commit -m "Se agregan las opciones para el manejo de los libros"
+git commit -m "Se agregan las opciones para el manejo de los libros"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/PrestamoController.java 
+git git status
+git status;
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/PrestamoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioPrestamo.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/PrestamoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/PrestamoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/LibroPrestamoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/PrestamoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/LibroPrestamoDB.java 
+git commit -m "Se agregan las opciones para el manejo de los prestamos de biblioteca"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/PrestamoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioPrestamo.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/PrestamoController.java 
+git commit -m "Se agrega la opcion de buscar el prestamo por su ID"
+git push origin main
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/MultaController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioMulta.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/MultaDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/MultaRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/MultaDB.java 
+git commit -m "Se agregan las opciones de y manejo de Multas"
+git push origin main 
+git status
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+mysql -u Milton -p
+git status
+java --version
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioInscripcion.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioAdministrador.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CursoMaestroRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioAdministrador.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioInscripcion.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CurriculoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/InscripcionDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/AdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/GrupoAcademicoDAO.java 
+git commit -m "Se modifico la forma de asignar los cursos a los estudiantes"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs
+git status
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/EstudianteDAO.java
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/LoginDAO.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Maestro/MaestroDAO.java 
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Connection/DBConnectionSingleton.java 
+git commit -m "Se cambio la forma de conectarse a la base de datos a una pool de conexiones"
+git push origin main 
+mysql -u Milton -p
+git status
+git src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/MaestroController.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/MaestroController.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioMaestro.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Maestro/MaestroDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/AsistenciaDiaRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/AsistenciaRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/AsistenciaDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/EstudianteCurso.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CursoMaestro.java 
+git status
+git commit -m "Se agregan las opciones del Maestro"
+git push origin main 
+mysql -u Milto -p
+mysql -u MiltoN -p
+mysql -u Milton -p
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Maestro/MaestroDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioMaestro.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/MaestroController.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/InscripcionDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/NotaDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/NotaRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/Nota.java 
+git commit -m "Se agrega el control de notas para los Maestros"
+git log
+cd Frontend_Proyecto2/
+ng serve
+node --version
+nmp version
+nvm version
+npm version
+nvm install v22
+ng serve
+ng version
+ng serve
+cd Frontend_Proyecto2/
+ng c g prueba -- skip tests
+nvm install v22
+ng c g prueba -- skip tests
+ng g c prueba -- skip tests
+ng g c prueba --skip tests
+ng g c prueba
+nvm list
+ng version
+ng --version
+ng serve
+ng g c src/components/prueba 
+npm install --save bootstrap
+npm install --save @fortawesome/fontawesome-free
+nmp install --save bootstrap-icons
+npm install --save bootstrap-icons
+ng g c src/components/crear
+ng g c /algo --skip tests 
+ng g c /algo --inline style skip tests
+ng g c /algo --style inline --skip tests
+ng g c /algo --style inline -- d
+ng g c /algo --style inline --skip test
+mysql -u Milton -p
+git status
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/EstudianteController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEstudiante.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Estudiante/EstudianteDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/PagoBoletaDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/InscripcionDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/MultaDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/InformacionMedicaRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/InformacionMedicaDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/ArmarEstudiante.java 
+git commit -m "Se agregan las opciones de los estudiantes"
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/PrestamoDAO.java 
+git commit --amend
+git push origin main 
+mysql -u Milton -p
+git status;
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/EmpleadoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/RespuestaLog.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/LoginController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioLogin.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/LoginDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/UsuarioDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/UsuarioCompleto.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioMaestro.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/LimiteTamaño.java 
+git commit -m "Se agregan las opciones para el control del login y cambio de contraseñas"
+git push origin main 
+mysql -u Milton -p
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/ConsultaEstudianteController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/RecepcionPagoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEmpleado.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/AdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioRecepcionPago.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/RecepcionPagoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/ConsultaEstudianteDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/SolvenciaEstudiante.java 
+git status
+git commit -m "Se agregan las opciones para la recepcion del pago de boletas del colegio"
+git push origin main
+git log
+mysql -u Milton -p 
+cd Descargas/
+nano ArchivoFlexProyecto2.jflex
+cd
+cd Descargas/
+java -jar jflex-full-1.9.1.jar ArchivoFlexProyecto2.jflex 
+cd
+cd Lab_Lenguajes_SS2026/
+git status
+git add .gitignore 
+cd Proyecto2_Lenguajes_SS2026/
+git add src/main/java/com/milton/proyecto2_lenguajes/Proyecto2_Lenguajes_SS2026.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/Inicializador.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/lenguaje/Token.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/lenguaje/TipoToken.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorLexico.java 
+git commit -m "Se agrega el analizador lexico y se declaran los tokens"
+git push origin main 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/exceptions/ErrorDeArchivoException.java 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/Inicializador.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/RespuestaArchivo.java 
+git commit -m "Se agrega el reconocimiento del archivo de entrada"
+git push origin main 
+git add src/main/java/com/milton/proyecto2_lenguajes/Inicializador.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+java -jar jflex-full-1.9.1.jar ArchivoFlexProyecto2.jflex 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/Inicializador.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/lenguaje/Token.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorLexico.java 
+git commit -m "Se agrega la obtencion de fila y columna de cada token"
+git push origin main
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorSintactico.java 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorSintactico.java 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorLexico.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/lenguaje/TipoToken.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/ast/NodoArbol.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/errores/ErrorSintactico.java 
+git status
+git commt -m "Se agrega el analizador sintactico"
+git commit -m "Se agrega el analizador sintactico"
+git push origin main
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/ControladorAnalisis.java 
+git commit -m "Se agrega la recoleccion de los simbolos para la tabla de simbolos"
+git push origin main
+java -jar jflex-full-1.9.1.jar ArchivoFlexProyecto2.jflex 
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/promt/ControladorPromt.java 
+git commit -m "Se agrega el escritor del promt"
+git push origin main 
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/frontend/
+git status
+git commit -m "Se agrega la vista del ide para visualizar los archivos"
+git push origin main
+git commit -m "Se actualiza la forma de manipular los archivos y la generacion del arhivo al compilar"
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/RespuestaArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoAnalisis.java 
+git commit -m "Se actualiza la forma de manipular los archivos y la generacion del arhivo al compil
+git push origin main
+git add src/main/java/com/milton/proyecto2_lenguajes/exceptions/ValorInvalidoException.java 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorSintactico.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/ControladorAnalisis.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoAnalisis.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/frontend
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/ControladorPromt.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java 
+git add commit -m "Se agrega la visualizacion de los resultados del analisis"
+git commit -m "Se agrega la visualizacion de los resultados del analisis"
+git status
+git push origin main
+git status
+git src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoAnalisis.java
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoAnalisis.java
+git add src/main/java/com/milton/proyecto2_lenguajes/reportes/
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/VisualizadorAST.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/Inicializador.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/ControladorAnalisis.java 
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ControladorDeArchivo.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoReportes.java 
+git status
+git commit -m "Se agrega la exportacion de archivos, reportes y AST en html"
+git push origin main 
+git status
+git src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorSintactico.java
+git src/main/java/com/milton/proyecto2_lenguajes/frontend/
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorSintactico.java
+git add src/main/java/com/milton/proyecto2_lenguajes/frontend/
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java 
+git commit -m "Se corrige el modo panico"
+git status
+git push origin main
+cd Frontend_Proyecto2/
+ng g c src/components/login --skip-tests
+nvm install v22
+ng g c src/components/login --skip-tests
+npm install v22
+nvm install v22
+nvm list
+nvm use v22.23.4
+ng g c src/components/login --skip-tests
+node -v
+npm -v
+nmp list -g --depth=0
+npm list -g --depth=0
+npm install -g @angular/cli
+ng g c src/components/login --skip-tests
+ng version
+ng g c components/login --skip-tests
+cd Frontend_Proyecto2/
+ng serve
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/reportes/ReportesHtml.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoReportes.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/TablaSimbolos.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/errores/ErrorSemantico.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/AnalizadorSintactico.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/ControladorAnalisis.java 
+git status
+git restore --staged src/main/java/com/milton/proyecto2_lenguajes/reportes/ReportesHtml.java
+git restore --staged src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java
+git restore --staged src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoReportes.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/compilador/
+git status
+git commit -m "Se agrega el analisis sintactico minimo requerido"
+git push origin main 
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoReportes.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/reportes/
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java 
+cd target
+java -jar Proyecto2_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar 
+cd .//
+cd ../
+git status
+git add src/main/java/com/milton/proyecto2_lenguajes/controladores/ResultadoReportes.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/re
+git add src/main/java/com/milton/proyecto2_lenguajes/reportes/ReportesHtml.java 
+git add src/main/java/com/milton/proyecto2_lenguajes/resultados/OrdenarResultados.java 
+git add pom.xml 
+git add nbactions.xml 
+git commit -m "Se agrega actualiza la visualizacion de los reportes con los errores semanticos"
+git push origin main
+ng serve
+nvm -v
+nmp -v
+npm -v
+node version
+nvm install v22
+npm -v
+ng serve
+ng serve
+ng version
+nvm install v22
+ng version
+git status
+cd ../
+git status
+ng version
+nvm install v22
+ng version
+nvm -v
+ng g c components/sup --skip-test
+ng g c components/sup --skip-tests
+ng version
+nvm install v22
+ng serve
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+cd target/
+java -jar Proyecto2_Lenguajes_SS2026-1.0-SNAPSHOT-jar-with-dependencies.jar
+git staus
+git status
+cd
+java -jar JFLAP7.1.jar 
+mysql -u Milton .p
+mysql -u Milton -p
+git status
+git add Documentacion/DB_Proyecto2_SS2026.sql 
+git commit -m "Se actuailza la base de datos a una version mas completa con datos de prueba"
+git push origin main
+git status
+ng version
+nvm install v22
+ng version
+ng -v
+ng --version
+ng serve
+nvm install
+nvm install v22
+ng serve
+cd
+nvm alias default 22
+nvm use default
+node -v
+npm -v
+which code
+which ng
+ng --version
+ng --version
+ng --version
+nvm -v
+ng --version
+nvm install v22
+ng version
+ng --version
+nvm -v
+ng --version
+ng --versio
+ng --version
+ng --version
+cd
+cd IPC2_2026/
+git status
+git pull
+ng --version
+mysql -u Milton -p
+ng --version
+ng --version
+ng version
+ng server
+ng serve
+cd ../
+git pull
+ng g c components/super-admin/layout --skip-tests --inline-style
+ng g c components/super-admin/layout-super-admin --skip-tests --inline-style
+ng g c components/super-admin/control-ciclo-escolar --skip-tests --inline-style
+ng g c components/super-admin/header --skip-tests --inline-style
+ng g c components/super-admin/menu --skip-tests --inline-style
+ng g c components/super-admin/control-ciclo-escolar/form --skip-tests --inline-style
+cd
+cd IPC2_2026/
+cd app-angular/
+ng serve
+nvm install v22
+ng serve
+npm install v22
+npm version
+ng serve
+npm install
+ng serve
+ng server
+ng serve
+mysql -u Milton -p
+cd
+cd Lab_IPC2_SS2026/Proyecto2_IPC2_SS2026/
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/AdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/Respuesta.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/AdministradorController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCarrera.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/GradoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/GrupoAcademicoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/CurriculoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/GrupoAcademicoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/SuperAdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarreraDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioSuperAdmin.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/CarreraRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/AñoLectivoRequest.java 
+git commit -m "Correciones menores para coincidir con el Frontend"
+git push origin main 
+git status
+git add Frontend_Proyecto2/
+git status
+git restore --staged Frontend_Proyecto2/src/app/servicios/
+git restore --staged Frontend_Proyecto2/src/app/shared/
+git restore --staged Frontend_Proyecto2/src/app/components/modelos/
+git restore --staged Frontend_Proyecto2/src/app/components/paginas/admin/
+git restore --staged Frontend_Proyecto2/src/app/components/paginas/super-admin/
+git status
+git commit -m "Frontend inicial y el Login preliminar"
+git push origin main
+cd
+mysql -u Milton -p
+ng g c components/super-admin/paginas/super-admin/ciclo-escolar/modificar --skip-tests --inline-style
+ng g c components/paginas/super-admin/ciclo-escolar/modificar --skip-tests --inline-style
+ng g c components/paginas/super-admin/controlar-ciclo-escolar/modificar --skip-tests --inline-style
+ng g c components/paginas/super-admin/control-ciclo-escolar/modificar --skip-tests --inline-style
+ng g c components/paginas/admin/asignar-curso-maestro --skip-tests --inline-style
+ng g c components/paginas/admin/componentes/menu --skip-tests --inline-style
+ng g c components/paginas/admin/componentes/header --skip-tests --inline-style
+ng g c components/header --skip-tests --inline-style
+ng g c components/paginas/admin/carrera --skip-tests --inline-style
+ng g c components/paginas/admin/control-carrera/form-carrera --skip-tests --inline-style
+ng g c components/paginas/admin/control-carrera/crear-carrera --skip-tests --inline-style
+ng g c components/paginas/admin/control-carrera/modificar-carrera --skip-tests --inline-style
+ng serve
+watch -n 1 'upower -i $(upower -e | grep BAT) | grep -E "state|percentage|energy-rate|time to empty|time to full"'
+cd
+mysql -u Milton -p
+ng g c components/paginas/admin/control-curso --skip-tests --inline-style
+ng g c components/paginas/admin/control-curso/crear-curso --skip-tests --inline-style
+ng g c components/paginas/admin/control-curso/modificar-curso --skip-tests --inline-style
+ng g c components/paginas/admin/control-curso/form-curso --skip-tests --inline-style
+ng g c components/paginas/admin/control-grupo --skip-tests --inline-style
+ng g c components/paginas/admin/control-grupo/crear-para-grado --skip-tests --inline-style
+ng g c components/paginas/admin/control-grupo/crear-para-carrera --skip-tests --inline-style
+ng g c components/paginas/admin/control-curricculo --skip-tests --inline-style
+ng g c components/paginas/admin/control-curricculo/crear-para-grado --skip-tests --inline-style
+ng g c components/paginas/admin/control-curricculo/crear-para-carrera --skip-tests --inline-style
+ng g c components/paginas/admin/control-curricculo/modificar-para-carrera --skip-tests --inline-style
+ng g c components/paginas/admin/control-curricculo/modificar-para-grado --skip-tests --inline-style
+ng g c components/paginas/secretaria/layout-secretaria --skip-tests --inline-style
+ng g c components/paginas/secretaria/componentes/menu-secretaria --skip-tests --inline-style
+ng g c components/paginas/secretaria/inscripcion-primer-ingreso --skip-tests --inline-style
+ng g c components/paginas/maestro/layout-maestro --skip-tests --inline-style
+ng g c components/paginas/maestro/componentes/menu-maestro --skip-tests --inline-style
+ng g c components/paginas/maestro/consulta-curso --skip-tests --inline-style
+cd ../
+git status
+git add Frontend_Proyecto2/src/app/components/paginas/admin/layout-admin/
+git add Frontend_Proyecto2/src/app/components/paginas/admin/control-carrera/
+git commit -m "Frontend del manejo de carreras"
+git push origin main
+git add Frontend_Proyecto2/src/app/components/paginas/admin/control-curso/
+git commit -m "Frontend del control de los cursos"
+git commit --amend Frontend_Proyecto2/src/app/components/paginas/admin/componentes
+git commit --amend Frontend_Proyecto2/src/app/components/paginas/admin/componentes/
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/GrupoAcademicoDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/Seccion.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/GrupoAcademicoRequest.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/SuperAdministradorDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/SuperAdminController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioGrupoAcademico.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/GrupoAcademicoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCurso.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CursoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Administrador/CarreraDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioCarrera.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/CarreraController.java 
+git commit -m "Correcciones del Backend para coincidir con el Frontend"
+git push origin main 
+git log
+ng serve
+mysql -u Milton -p
+ng g c components/paginas/maestro/opciones-curso --skip-tests --inline-style
+java -jar JFLAP7.1.jar 
+ng g c components/paginas/maestro/opciones-curso/estudiantes --skip-tests --inline-style
+ng g c components/paginas/maestro/opciones-curso/asistencia --skip-tests --inline-style
+ng g c components/paginas/maestro/opciones-curso/tomar-asistencia --skip-tests --inline-style
+ng serv
+ng serve
+mysql -u Milto -p
+mysql -u Milton -p
+cd Lab_Lenguajes_SS2026/
+git status
+git add Proyecto2_Lenguajes_SS2026/Documentacion/
+git status
+git commit -m "Se incluye la documentacion"
+git push origin main
+git status
+ng g c components/paginas/maestro/opciones-curso/modificar-nota --skip-tests --inline-style
+ng g c components/paginas/maestro/opciones-curso/menu-nota --skip-tests --inline-style
+ng g c components/paginas/maestro/opciones-curso/modificar-nota --skip-tests --inline-style
+ng g c components/paginas/login/primer-ingreso --skip-tests --inline-style
+ng g c components/paginas/login/recuperar-contrasenia --skip-tests --inline-style
+ng g c components/paginas/login/cambiar-contrasenia --skip-tests --inline-style
+ng g c components/paginas/admin/nuevo-contrato --skip-tests --inline-style
+ng g c components/paginas/admin/ver-empleados --skip-tests --inline-style
+ng g c components/paginas/super-admin/control-grado --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/control-libro --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/control-libro/form --skip-tests --inline-style -d
+ng g c components/paginas/bibliotecario/control-libro/form --skip-tests --inline-style --d
+ng g c components/paginas/bibliotecario/control-libro/form --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/layout-bibliotecario --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/menu --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/control-libro/crear-libro --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/control-libro/modificar-libro --skip-tests --inline-style
+ng g c components/paginas/admin/generar-boletas --skip-tests --inline-style
+ng g c components/paginas/secretaria/recepcion-pago --skip-tests --inline-style
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Maestro/
+git status
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/IngresoDB.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/PromedioCursoDB.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioReporte.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/ReporteController.java 
+git commit -m "Se agregan actualizan las opciones de el Maestro"
+git push origin main
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioLogin.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/LoginController.java
+git status
+ng serve
+mysql -u Milton -p
+ng g c components/paginas/secretaria/consular-expediente --skip-tests --inline-style
+ng g c components/paginas/admin/reportes --skip-tests --inline-style
+ng g c components/paginas/reportes/reporte-promedios --skip-tests --inline-style
+ng g c components/paginas/super-admin/reportes-sup-adm-promedio --skip-tests --inline-style
+ng g c components/paginas/secretaria/reportes-secretaria-promedio --skip-tests --inline-style
+ng g c components/paginas/reportes/reporte-solvencia --skip-tests --inline-style
+ng g c components/paginas/super-admin/reportes-sup-adm-solvencias --skip-tests --inline-style
+ng g c components/paginas/admin/reportes-admin-solvencia --skip-tests --inline-style
+ng g c components/paginas/secretaria/reporte-secre-solvencia --skip-tests --inline-style
+ng g c components/paginas/reportes/historial-pagos-estudiante --skip-tests --inline-style
+ng g c components/paginas/admin/reportes-admin-historial-pago --skip-tests --inline-style
+ng g c components/paginas/super-admin/reportes-historial-pago --skip-tests --inline-style
+ng g c components/paginas/reportes/ingresos --skip-tests --inline-style
+ng g c components/paginas/super-admin/reporte-ingresos --skip-tests --inline-style
+ng g c components/paginas/admin/reporte-admin-ingresos --skip-tests --inline-style
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/
+git status
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Reportes/ReporteDAO.java
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/EmpleadoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/GradoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/BoletaPagoDB.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioReporte.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/ExportarReporteController.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/ReporteController.java 
+git status
+git commit -m "Actualizaciones del backend para el frontend"
+git push origin main
+git status
+git add Frontend_Proyecto2/src/components/contador/contador.component.html
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Reportes/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/ReporteController.java 
+git commit -m "Se agregan los reportes"
+git push orign main
+git push origin main
+git status
+cd
+mysql -u Milton -p
+ng g c components/paginas/bibliotecario/prestamo-libro --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/conclusion-prestamo --skip-tests --inline-style
+cd ../
+git status
+git add Frontend_Proyecto2/src/app/components/modelos/
+git add Frontend_Proyecto2/src/app/servicios/
+git add Frontend_Proyecto2/src/app/shared/
+git add Frontend_Proyecto2/src/app/app.routes.ts 
+git add Frontend_Proyecto2/src/app/components/header/
+git add Frontend_Proyecto2/src/styles.css 
+gi commit -m "Utilidades para el funcionamiento del programa"
+git commit -m "Utilidades para el funcionamiento del programa"
+git status
+git add 
+git add Frontend_Proyecto2/src/app/components/paginas/reportes/
+git status
+git commit -m "visualizacion de Reportes"
+git push origin main 
+git add Frontend_Proyecto2/src/app/components/paginas/super-admin/
+git status
+git commit -m "Crud de Super administrador"
+git push origin main
+git add Frontend_Proyecto2/src/app/components/paginas/admin/
+git status
+git commit -m "crud del administrador"
+git push origin main 
+git status
+git add Frontend_Proyecto2/src/app/components/paginas/s
+git commit -m "crud del maestro"
+git push origin main 
+git status
+ng serve
+cd IPC2_2026/
+cd app-angular/
+ng serve
+cd ../
+git pull
+cd app-angular
+ng serve
+cd IPC2_2026/
+cd app-angular/
+ng serve
+mysql -u Milton -p
+ng g c components/paginas/bibliotecario/conclusion-prestamo/modal --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/conclusion-prestamo/card-prestamo --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/recepcion-multa --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/recepcion-multa/card-multa --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/recepcion-multa/modal --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/recepcion-multa/modal-multa --skip-tests --inline-style
+ng g c components/paginas/estudiante/layout-estudiante --skip-tests --inline-style
+ng g c components/paginas/estudiante/menu-estudiante --skip-tests --inline-style
+ng g c components/paginas/estudiante/consultar-notas --skip-tests --inline-style
+git status
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Constantes/LibroPrestamo.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/UsuarioDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Bibliotecario/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Secretaria/ConsultaEstudianteDAO.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosRequest/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/PrestamoController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/UsuarioController.java 
+git status
+git add Frontend_Proyecto2/src/app/app.routes.ts 
+git add Frontend_Proyecto2/src/app/components/modelos/
+git add Frontend_Proyecto2/src/app/components/paginas/bibliotecario/
+git status
+git add Frontend_Proyecto2/src/app/servicios/
+git add -u
+git status
+git restore --staged Documentacion/DB_Proyecto2_SS2026.sql
+git restore --staged Frontend_Proyecto2/src/app/components/paginas/login/login.html
+git restore --stagen Frontend_Proyecto2/src/app/components/paginas/login/login.ts
+git restore --staged Frontend_Proyecto2/src/app/components/paginas/login/login.ts
+git restore --stagen pom.xml
+git restore --staged pom.xml
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/JakartaRestConfiguration.java
+git status
+git commit -m 
+git commit -m "Crud del bibliotecario con modificaciones del backend"
+git push origin main
+git status
+git add src/main/webapp/
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/ExportarReporteController.java 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/JakartaRestConfiguration.java 
+git add pom.xml 
+git add Documentacion/DB_Proyecto2_SS2026.sql 
+git commit -m "Exportacion de Reportes usando JR"
+git push origin main
+mysql -u Milton -p
+ng g c components/paginas/estudiante/estado-cuenta --skip-tests --inline-style
+ng g c components/paginas/reportes/historial-pagos-estudiante/tab --skip-tests --inline-style
+ng g c components/paginas/estudiante/consultar-libros --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/control-libro/card-libro --skip-tests --inline-style
+ng g c components/paginas/bibliotecario/lista-libros --skip-tests --inline-style
+ng g c components/paginas/admin/control-curriculo/modal-curriculo --skip-tests --inline-style
+ng g c components/paginas/admin/control-curriculo/modal-curricculo --skip-tests --inline-style
+ng g c components/paginas/admin/control-curricculo/modal-curriculo --skip-tests --inline-style
+ng g c components/paginas/admin/lista-cursos --skip-tests --inline-style
+ng g c components/paginas/admin/lista-grados-normales --skip-tests --inline-style
+ng g c components/paginas/admin/lista-cursos --skip-tests --inline-style
+ng --version
+ng g c components/paginas/secretaria/reinscripcion --skip-tests --inline-style
+ng g c components/paginas/super-admin/super-menu --skip-tests --inline-style
+ng g c components/paginas/secretaria/lista-grupos --skip-tests --inline-style
+ng serve
+git status
+git add src/main/resources/META-INF/persistence.xml 
+git add pom.xml 
+git add src/main/java/com/mycompany/proyecto2_ipc2_ss2026/
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Estudiante/EstudianteDAO.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEstudiante.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/EstudianteController.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/SecretariaController.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/AñoInscrito.java 
+gir restore --staged pom.xml 
+git restore --staged pom.xml 
+git status
+git add Frontend_Proyecto2/src/app/app.routes.ts 
+git add Frontend_Proyecto2/src/app/components/header/
+git add Frontend_Proyecto2/src/app/components/modelos/
+git add Frontend_Proyecto2/src/app/components/paginas/login/
+git add Frontend_Proyecto2/src/app/components/paginas/maestro/
+git add Frontend_Proyecto2/src/app/servicios/estudiante-service.ts 
+git add Frontend_Proyecto2/src/app/servicios/login-service.ts 
+git restore --staged Frontend_Proyecto2/src/app/servicios/estudiante-service.ts 
+git add pom.xml 
+git add Frontend_Proyecto2/src/app/servicios/auth-service.ts 
+git add Frontend_Proyecto2/src/app/servicios/role-guard-service.ts 
+git status
+git commit -m "Proteccion de Rutas y Opciones de Inicion de Sesion"
+git push origin main
+git status
+git add .
+git status
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/DAOs/Estudiante/EstudianteDAO.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/Servicios/ServicioEstudiante.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/EstudianteController.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/resources/SecretariaController.java 
+git restore --staged src/main/java/com/mycompany/proyecto2_ipc2_ss2026/ModelosDB/AñoInscrito.java 
+git restore --staged Frontend_Proyecto2/src/app/components/paginas/estudiante/
+git commit -m "Correcciones menores y de logica y de componentes"
+git push origin main
+git status
+git add .
+git status
+git commit -m "Opciones del Estudiante"
+git push origin main 
+git status
+git add .
+git commit -m "Correccion de Errores y opcion de reinscribir"
+git status
+git push origin main 
+git status
+git add .
+git commit -m "Se Agrega el manual Tecnico"
+git push origin main 
+git status
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+cd Descargas/
+cd
+java -jar JFLAP7.1.jar 
+ng serve
+cd mysql -u Milton -p
+mysql -u Milton -p
+cd
+cd Lab_IPC2_SS2026/Proyecto2_IPC2_SS2026/Frontend_Proyecto2/
+cd ../
+git status
+cd Proyectos U
+cd Proyectos\ U
+cd Proyecto2_IPC2_SS2026/
+cd Frontend_Proyecto2/
+ng serve
+cd
+mysql -u Milton -p
+java -jar JFLAP7.1.jar 
+sudo apt update
+sudo apt upgrade
+df-h
+df -h
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+java -jar JFLAP7.1.jar 
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
+watch -n 5 "upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate"
+upower -i /org/freedesktop/UPower/devices/battery_BAT0 | grep energy-rate
