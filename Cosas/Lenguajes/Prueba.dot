@@ -1,0 +1,10 @@
+digraph Automata {
+	inicio [shape=point];
+	inicio -> q0;
+    rankdir=LR;
+	q0 [shape=circle];	
+	q2 [shape=doublecircle];
+    q0 -> q1 [label="a"];
+    q1 -> q2 [label="b"];
+    q2 -> q2 [label="a"];
+}

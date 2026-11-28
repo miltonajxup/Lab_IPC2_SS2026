@@ -1,0 +1,44 @@
+<app-header [rol]="rol"></app-header>
+<div class="d-flex border-bottom">
+    <app-menu></app-menu>
+    <main class="content flex-grow-1 p-4 border-start">
+
+        <h3 class="text-center titulo p-3">Elimina Curso del Curriculo de un Grado</h3>
+        <p class="t25">Selecciona un grado para ver los Cursos del Curriculo</p>
+
+        <button class="btn btn-primary" routerLink="/curriculo">Regresar</button>
+
+        @if (mensajeError()) {
+            <div class="text-danger text-center t20">{{mensajeError()}}</div>
+        }
+        @if (operacionCompletada()) {
+            <div class="text-success text-center t20">Se ha Eliminado un Curriculo</div>
+        }
+
+        <div class="t25 d-flex flex-row justify-content-center gap-5">
+
+            <app-lista-grados-normales [idGrado]="idGrado()" (gradoSelecionado)="setGrado($event)"></app-lista-grados-normales>
+            
+            <div class="column text-center ">
+                Lista de Cursos
+                @if (curriculos()) {
+                    @for (curriculo of curriculos(); track curriculo.id) {
+                        <div class="card w-100 mx-auto mb-2 text-center align-items-center">
+                            {{curriculo.curso}}
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#deleteModal"
+                            title="Confirmar Eliminacion {{ curriculo.id}}" 
+                            type="button" 
+                            class="btn-del w-50"
+                            (click)="setOpcionEliminar(curriculo)" >
+                            Eliminar
+                            </button>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+
+        <app-modal-curriculo [curriculoSeleccionado]="curriculoSeleccionado()!" (confirmacionDeAccion)="eliminarCurriculo()"></app-modal-curriculo>
+        
+    </main>
+</div>

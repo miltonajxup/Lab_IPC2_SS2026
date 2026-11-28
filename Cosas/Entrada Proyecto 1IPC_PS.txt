@@ -1,0 +1,224 @@
+ubuntu@ubuntu:~$ ~/.ssh
+bash: /home/ubuntu/.ssh: Is a directory
+ubuntu@ubuntu:~$ ls -la ~/.ssh
+total 0
+drwx------  2 ubuntu ubuntu  40 May 27 21:18 .
+drwxr-x--- 18 ubuntu ubuntu 420 May 27 21:18 ..
+ubuntu@ubuntu:~$ 
+
+
+USUARIO("jperez","miPass123",1)
+USUARIO("mlopez","ClaveSegura7",2)
+USUARIO("admin01","AdminPass99",3)
+USUARIO("cgarcia","passWord88",1)
+USUARIO("rrodriguez","Rr123456",2)
+USUARIO("alopez","Alopez789",1)
+USUARIO("mmartinez","Martinez123",2)
+USUARIO("dhernandez","DHernan22",1)
+USUARIO("jramirez","Ramirez777",2)
+USUARIO("svasquez","SVasquez55",1)
+USUARIO("pcastillo","PCastillo9",2)
+USUARIO("lortiz","Ortiz2024",1)
+USUARIO("ealvarez","EAlvarez66",2)
+USUARIO("fcruz","FCruz890",1)
+USUARIO("gfuentes","GFuentes44",2)
+USUARIO("hcastro","HCastro123",1)
+USUARIO("ivargas","IVargas321",2)
+USUARIO("jmorales","JMorales11",1)
+USUARIO("klopez","KLopez2025",2)
+USUARIO("nramirez","NRamirez88",3)
+
+USUARIO("jperez","123",1)
+USUARIO("","password123",2)
+USUARIO("usuario1","passValido",5)
+USUARIO("usuario2","pass con espacios",1)
+USUARIO("usuario3","abc12",2)
+
+DESTINO("Cancún", "México", "Playas del Caribe mexicano")
+DESTINO("París", "Francia", "Ciudad del amor y la luz")
+DESTINO("Roma", "Italia", "Historia antigua y monumentos")
+DESTINO("Londres", "Reino Unido", "Capital británica con museos")
+DESTINO("Tokio", "Japón", "Mezcla de tradición y modernidad")
+DESTINO("Nueva York", "Estados Unidos", "Ciudad que nunca duerme")
+DESTINO("Barcelona", "España", "Arquitectura y playas")
+DESTINO("Sídney", "Australia", "Opera House y playas")
+DESTINO("Rio de Janeiro", "Brasil", "Carnaval y playas icónicas")
+DESTINO("Moscú", "Rusia", "Capital con historia y arquitectura")
+DESTINO("Beijing", "China", "Ciudad imperial y moderna")
+DESTINO("Estambul", "Turquía", "Puente entre Europa y Asia")
+DESTINO("San Petersburgo", "Rusia", "Palacios y canales")
+DESTINO("Lisboa", "Portugal", "Colores y colinas históricas")
+DESTINO("Dubái", "Emiratos Árabes Unidos", "Rascacielos y lujo")
+DESTINO("Cancún Isla Mujeres", "México", "Isla cercana con playas")
+DESTINO("Bangkok", "Tailandia", "Templos y vida nocturna")
+DESTINO("Ámsterdam", "Países Bajos", "Canales y cultura ciclista")
+DESTINO("Venecia", "Italia", "Canales y góndolas")
+DESTINO("Ciudad de México", "México", "Historia y gastronomía")
+
+DESTINO("", "México", "Falta nombre")
+DESTINO("Machu Picchu", "", "Ruinas antiguas")
+DESTINO("Cancún", "México", "")
+DESTINO("Roma", "Italia", "Una descripción muy larga que excede lo permitido si hubiera límite")
+DESTINO("París", "Francia", "")
+
+PROVEEDOR("TACA Airlines", 1, "Guatemala")
+PROVEEDOR("Avianca", 1, "Colombia")
+PROVEEDOR("Air France", 1, "Francia")
+PROVEEDOR("Hilton", 2, "Estados Unidos")
+PROVEEDOR("Marriott", 2, "Estados Unidos")
+PROVEEDOR("Iberostar", 2, "España")
+PROVEEDOR("Turismo Maya", 3, "México")
+PROVEEDOR("Expediciones Andes", 3, "Perú")
+PROVEEDOR("City Tours Roma", 3, "Italia")
+PROVEEDOR("Traslados Cancun", 4, "México")
+PROVEEDOR("Taxi Express", 4, "México")
+PROVEEDOR("Uber", 4, "Estados Unidos")
+PROVEEDOR("Rent a Car Dubai", 5, "Emiratos Árabes Unidos")
+PROVEEDOR("Guía Local Tokio", 5, "Japón")
+PROVEEDOR("Servicio VIP París", 5, "Francia")
+PROVEEDOR("Lufthansa", 1, "Alemania")
+PROVEEDOR("NH Hotels", 2, "España")
+PROVEEDOR("Viajes Amazonia", 3, "Brasil")
+PROVEEDOR("Traslados Roma", 4, "Italia")
+PROVEEDOR("Servicio Extra Barcelona", 5, "España")
+
+PROVEEDOR("", 1, "México")              # Nombre vacío
+PROVEEDOR("Aerolinea Falsa", 6, "México")  # Tipo inválido (solo 1-5)
+PROVEEDOR("Hotel Fantasía", 2, "")       # País vacío
+PROVEEDOR("Tour Inexistente", 0, "Perú") # Tipo inválido (0)
+PROVEEDOR("", 3, "")                      # Nombre y país vacíos
+
+PAQUETE("Caribe Magico 7 noches", "Cancún", 7, 18500.00, 20)
+PAQUETE("Roma Historica 5 dias", "Roma", 5, 1500.00, 15)
+PAQUETE("Paris Romantic 4 dias", "París", 4, 1200.50, 10)
+PAQUETE("Londres Express 3 dias", "Londres", 3, 900.00, 12)
+PAQUETE("Tokio Cultura 6 dias", "Tokio", 6, 2000.00, 18)
+PAQUETE("NYC Tour 5 dias", "Nueva York", 5, 1800.00, 15)
+PAQUETE("Barcelona y Playas 4 dias", "Barcelona", 4, 1600.00, 20)
+PAQUETE("Sídney Aventura 7 dias", "Sídney", 7, 2500.00, 10)
+PAQUETE("Rio Carnaval 5 dias", "Rio de Janeiro", 5, 1700.00, 12)
+PAQUETE("Moscú Clasico 6 dias", "Moscú", 6, 2200.00, 8)
+PAQUETE("Beijing Cultural 5 dias", "Beijing", 5, 2000.00, 14)
+PAQUETE("Estambul Historica 4 dias", "Estambul", 4, 1400.00, 16)
+PAQUETE("Lisboa y Colinas 3 dias", "Lisboa", 3, 1100.00, 12)
+PAQUETE("Dubái Lujo 6 dias", "Dubái", 6, 5000.00, 8)
+PAQUETE("Bangkok Templos 5 dias", "Bangkok", 5, 1300.00, 15)
+PAQUETE("Venecia Canales 4 dias", "Venecia", 4, 1500.00, 10)
+PAQUETE("Ciudad de México Cultural 3 dias", "Ciudad de México", 3, 1200.00, 20)
+PAQUETE("Cancún Isla Mujeres 3 dias", "Cancún Isla Mujeres", 3, 900.00, 12)
+PAQUETE("San Petersburgo Palacios 5 dias", "San Petersburgo", 5, 1800.00, 12)
+PAQUETE("Amsterdam Ciclista 4 dias", "Ámsterdam", 4, 1400.00, 14)
+
+PAQUETE("", "Cancún", 7, 18500.00, 20)                       # Nombre vacío
+PAQUETE("Tour Negativo", "Roma", -3, 1500.00, 12)            # Duración negativa
+PAQUETE("Precio Negativo", "París", 4, -1200.00, 10)         # Precio negativo
+PAQUETE("Capacidad Cero", "Londres", 3, 900.00, 0)           # Capacidad inválida
+PAQUETE("Destino No Valido", "DestinoX", 5, 1000.00, 10)     # Destino no existe
+
+SERVICIO_PAQUETE("Caribe Magico 7 noches", "TACA Airlines", "Vuelo redondo GUA-CUN", 5200.00)
+SERVICIO_PAQUETE("Roma Historica 5 dias", "Air France", "Vuelo internacional", 800.00)
+SERVICIO_PAQUETE("Paris Romantic 4 dias", "Air France", "Vuelo ida y vuelta", 750.00)
+SERVICIO_PAQUETE("Londres Express 3 dias", "Hilton", "Hospedaje 3 noches", 400.00)
+SERVICIO_PAQUETE("Tokio Cultura 6 dias", "Guía Local Tokio", "Tours guiados", 300.00)
+SERVICIO_PAQUETE("NYC Tour 5 dias", "Marriott", "Hospedaje 5 noches", 900.00)
+SERVICIO_PAQUETE("Barcelona y Playas 4 dias", "Iberostar", "Hotel frente al mar", 600.00)
+SERVICIO_PAQUETE("Sídney Aventura 7 dias", "Uber", "Traslados locales", 200.00)
+SERVICIO_PAQUETE("Rio Carnaval 5 dias", "Viajes Amazonia", "Excursiones", 350.00)
+SERVICIO_PAQUETE("Moscú Clasico 6 dias", "Lufthansa", "Vuelo internacional", 950.00)
+SERVICIO_PAQUETE("Beijing Cultural 5 dias", "City Tours Roma", "Tours culturales", 300.00)
+SERVICIO_PAQUETE("Estambul Historica 4 dias", "NH Hotels", "Hospedaje", 500.00)
+SERVICIO_PAQUETE("Lisboa y Colinas 3 dias", "Servicio Extra Barcelona", "Tours urbanos", 200.00)
+SERVICIO_PAQUETE("Dubái Lujo 6 dias", "Rent a Car Dubai", "Alquiler de vehículo", 800.00)
+SERVICIO_PAQUETE("Bangkok Templos 5 dias", "Guía Local Tokio", "Guía turístico", 250.00)
+SERVICIO_PAQUETE("Venecia Canales 4 dias", "City Tours Roma", "Tour en góndola", 300.00)
+SERVICIO_PAQUETE("Ciudad de México Cultural 3 dias", "Turismo Maya", "Tour cultural", 200.00)
+SERVICIO_PAQUETE("Cancún Isla Mujeres 3 dias", "Traslados Cancun", "Transporte hotel", 150.00)
+SERVICIO_PAQUETE("San Petersburgo Palacios 5 dias", "Lufthansa", "Vuelo redondo", 1000.00)
+SERVICIO_PAQUETE("Amsterdam Ciclista 4 dias", "Servicio VIP París", "Experiencia VIP", 450.00)
+
+SERVICIO_PAQUETE("", "TACA Airlines", "Vuelo", 500.00)                       # Paquete vacío
+SERVICIO_PAQUETE("Caribe Magico 7 noches", "", "Vuelo", 500.00)              # Proveedor vacío
+SERVICIO_PAQUETE("Roma Historica 5 dias", "ProveedorX", "Tour", 300.00)      # Proveedor no existe
+SERVICIO_PAQUETE("Paris Romantic 4 dias", "Air France", "", 400.00)          # Descripción vacía
+SERVICIO_PAQUETE("Londres Express 3 dias", "Hilton", "Hotel", -200.00)       # Costo negativo
+
+CLIENTE("1234567890101", "Cliente 1", "01/01/1990", "50000001", "cliente1@mail.com", "Guatemalteca")
+CLIENTE("1234567890102", "Cliente 2", "02/01/1990", "50000002", "cliente2@mail.com", "Guatemalteca")
+CLIENTE("1234567890103", "Cliente 3", "03/01/1990", "50000003", "cliente3@mail.com", "Guatemalteca")
+CLIENTE("1234567890104", "Cliente 4", "04/01/1990", "50000004", "cliente4@mail.com", "Guatemalteca")
+CLIENTE("1234567890105", "Cliente 5", "05/01/1990", "50000005", "cliente5@mail.com", "Guatemalteca")
+CLIENTE("1234567890106", "Cliente 6", "06/01/1990", "50000006", "cliente6@mail.com", "Guatemalteca")
+CLIENTE("1234567890107", "Cliente 7", "07/01/1990", "50000007", "cliente7@mail.com", "Guatemalteca")
+CLIENTE("1234567890108", "Cliente 8", "08/01/1990", "50000008", "cliente8@mail.com", "Guatemalteca")
+CLIENTE("1234567890109", "Cliente 9", "09/01/1990", "50000009", "cliente9@mail.com", "Guatemalteca")
+CLIENTE("1234567890110", "Cliente 10", "10/01/1990", "50000010", "cliente10@mail.com", "Guatemalteca")
+CLIENTE("1234567890111", "Cliente 11", "11/01/1990", "50000011", "cliente11@mail.com", "Guatemalteca")
+CLIENTE("1234567890112", "Cliente 12", "12/01/1990", "50000012", "cliente12@mail.com", "Guatemalteca")
+CLIENTE("1234567890113", "Cliente 13", "13/01/1990", "50000013", "cliente13@mail.com", "Guatemalteca")
+CLIENTE("1234567890114", "Cliente 14", "14/01/1990", "50000014", "cliente14@mail.com", "Guatemalteca")
+CLIENTE("1234567890115", "Cliente 15", "15/01/1990", "50000015", "cliente15@mail.com", "Guatemalteca")
+CLIENTE("1234567890116", "Cliente 16", "16/01/1990", "50000016", "cliente16@mail.com", "Guatemalteca")
+CLIENTE("1234567890117", "Cliente 17", "17/01/1990", "50000017", "cliente17@mail.com", "Guatemalteca")
+CLIENTE("1234567890118", "Cliente 18", "18/01/1990", "50000018", "cliente18@mail.com", "Guatemalteca")
+CLIENTE("1234567890119", "Cliente 19", "19/01/1990", "50000019", "cliente19@mail.com", "Guatemalteca")
+CLIENTE("1234567890120", "Cliente 20", "20/01/1990", "50000020", "cliente20@mail.com", "Guatemalteca")
+
+CLIENTE("", "Juan Perez", "01/01/1990", "55550001", "juan@mail.com", "Guatemalteca")
+CLIENTE("1234567890101", "Maria Lopez", "15/03/1990", "55551234", "maria@mail.com", "Guatemalteca")
+CLIENTE("1234567890121", "", "10/05/1995", "55550002", "cliente@mail.com", "Guatemalteca")
+CLIENTE("1234567890122", "Carlos Ruiz", "1995/05/10", "55550003", "carlos@mail.com", "Guatemalteca")
+CLIENTE("1234567890123", "Ana Gomez", "12/12/1992", "", "ana@mail.com", "Guatemalteca")
+
+RESERVACION("Caribe Magico 7 noches", jperez, "10/07/2025", "1234567890101|1234567890102")
+RESERVACION("Roma Historica 5 dias", mlopez, "15/08/2025", "1234567890103")
+RESERVACION("Paris Romantic 4 dias", admin01, "20/09/2025", "1234567890104|1234567890105")
+RESERVACION("Londres Express 3 dias", cgarcia, "05/10/2025", "1234567890106")
+RESERVACION("Tokio Cultura 6 dias", rrodriguez, "12/11/2025", "1234567890107|1234567890108")
+RESERVACION("NYC Tour 5 dias", alopez, "18/12/2025", "1234567890109")
+RESERVACION("Barcelona y Playas 4 dias", mmartinez, "22/01/2026", "1234567890110|1234567890111")
+RESERVACION("Sídney Aventura 7 dias", dhernandez, "14/02/2026", "1234567890112")
+RESERVACION("Rio Carnaval 5 dias", jramirez, "03/03/2026", "1234567890113|1234567890114")
+RESERVACION("Moscú Clasico 6 dias", svasquez, "25/04/2026", "1234567890115")
+RESERVACION("Beijing Cultural 5 dias", pcastillo, "10/05/2026", "1234567890116|1234567890117")
+RESERVACION("Estambul Historica 4 dias", lortiz, "18/06/2026", "1234567890118")
+RESERVACION("Lisboa y Colinas 3 dias", ealvarez, "27/07/2026", "1234567890119|1234567890120")
+RESERVACION("Dubái Lujo 6 dias", fcruz, "09/08/2026", "1234567890101")
+RESERVACION("Bangkok Templos 5 dias", gfuentes, "30/09/2026", "1234567890102|1234567890103")
+RESERVACION("Venecia Canales 4 dias", hcastro, "11/10/2026", "1234567890104")
+RESERVACION("Ciudad de México Cultural 3 dias", ivargas, "19/11/2026", "1234567890105|1234567890106")
+RESERVACION("Cancún Isla Mujeres 3 dias", jmorales, "05/12/2026", "1234567890107")
+RESERVACION("San Petersburgo Palacios 5 dias", klopez, "16/01/2027", "1234567890108|1234567890109")
+RESERVACION("Amsterdam Ciclista 4 dias", nramirez, "28/02/2027", "1234567890110")
+
+RESERVACION("", jperez, "10/07/2025", "1234567890101")                    # Paquete vacío
+RESERVACION("Roma Historica 5 dias", usuarioX, "15/08/2025", "1234567890103") # Usuario no existe
+RESERVACION("Paris Romantic 4 dias", admin01, "2025/09/20", "1234567890104")  # Fecha inválida
+RESERVACION("Londres Express 3 dias", cgarcia, "05/10/2025", "")          # Pasajeros vacío
+RESERVACION("Tokio Cultura 6 dias", rrodriguez, "12/11/2025", "9999999999999") # DPI no existe
+
+PAGO("1", 18500.00, 1, "05/06/2025")
+PAGO("2", 1500.00, 2, "06/06/2025")
+PAGO("3", 1200.50, 3, "07/06/2025")
+PAGO("4", 900.00, 1, "08/06/2025")
+PAGO("5", 2000.00, 2, "09/06/2025")
+PAGO("6", 1800.00, 3, "10/06/2025")
+PAGO("7", 1600.00, 1, "11/06/2025")
+PAGO("8", 2500.00, 2, "12/06/2025")
+PAGO("9", 1700.00, 3, "13/06/2025")
+PAGO("10", 2200.00, 1, "14/06/2025")
+PAGO("11", 2000.00, 2, "15/06/2025")
+PAGO("12", 1400.00, 3, "16/06/2025")
+PAGO("13", 1100.00, 1, "17/06/2025")
+PAGO("14", 5000.00, 2, "18/06/2025")
+PAGO("15", 1300.00, 3, "19/06/2025")
+PAGO("16", 1500.00, 1, "20/06/2025")
+PAGO("17", 1200.00, 2, "21/06/2025")
+PAGO("18", 900.00, 3, "22/06/2025")
+PAGO("19", 1800.00, 1, "23/06/2025")
+PAGO("20", 1400.00, 2, "24/06/2025")
+
+PAGO("", 18500.00, 1, "05/06/2025")                # Reservación vacía
+PAGO("RES-99999", 1500.00, 2, "10/06/2025")       # Reservación no existe
+PAGO("RES-00003", -1200.50, 3, "12/06/2025")      # Monto negativo
+PAGO("RES-00004", 900.00, 5, "15/06/2025")        # Método inválido
+PAGO("RES-00005", 2000.00, 2, "2025/06/18")       # Fecha inválida

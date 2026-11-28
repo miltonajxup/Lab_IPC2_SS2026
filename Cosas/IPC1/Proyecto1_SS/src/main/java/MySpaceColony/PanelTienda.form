@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="55" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="103" alignment="0" groupAlignment="0" max="-2" attributes="0">
+                      <Component id="botonComprarCeldas" max="32767" attributes="0"/>
+                      <Component id="textoComprarCeldas" max="32767" attributes="0"/>
+                  </Group>
+                  <Component id="botonComprarAbonos" min="-2" pref="277" max="-2" attributes="0"/>
+                  <Component id="textoComprarAbonos" min="-2" pref="244" max="-2" attributes="0"/>
+                  <Component id="textoVenderPlantas" min="-2" pref="396" max="-2" attributes="0"/>
+                  <Component id="botonComprarPlantas" min="-2" pref="277" max="-2" attributes="0"/>
+                  <Component id="textoComprarPlantas" min="-2" pref="244" max="-2" attributes="0"/>
+                  <Component id="botonVenderPlantas" alignment="0" min="-2" pref="349" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace pref="68" max="32767" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="textoVenderProductosSubmarinos" min="-2" pref="565" max="-2" attributes="0"/>
+                  <Component id="textoComprarCrias" min="-2" pref="407" max="-2" attributes="0"/>
+                  <Component id="botonComprarCrias" min="-2" pref="277" max="-2" attributes="0"/>
+                  <Component id="textoVentasAnimales" min="-2" pref="423" max="-2" attributes="0"/>
+                  <Component id="botonVentasAnimales" min="-2" pref="366" max="-2" attributes="0"/>
+                  <Component id="textoComprarComidaAnimales" min="-2" pref="454" max="-2" attributes="0"/>
+                  <Component id="botonComprarComidaAnimales" min="-2" pref="293" max="-2" attributes="0"/>
+                  <Group type="102" alignment="0" attributes="0">
+                      <Component id="botonVenderProductosSumbarinos" min="-2" pref="373" max="-2" attributes="0"/>
+                      <EmptySpace pref="237" max="32767" attributes="0"/>
+                      <Component id="botonComprarExtractores" min="-2" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+              <EmptySpace max="-2" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="28" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="textoComprarCeldas" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="textoVenderProductosSubmarinos" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="botonComprarCeldas" alignment="3" min="-2" pref="78" max="-2" attributes="0"/>
+                  <Component id="botonVenderProductosSumbarinos" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+                  <Component id="botonComprarExtractores" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="22" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="textoComprarPlantas" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="textoComprarCrias" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="botonComprarPlantas" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+                  <Component id="botonComprarCrias" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="39" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="textoVenderPlantas" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="textoVentasAnimales" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="botonVenderPlantas" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+                  <Component id="botonVentasAnimales" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="38" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="textoComprarAbonos" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="textoComprarComidaAnimales" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="botonComprarAbonos" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+                  <Component id="botonComprarComidaAnimales" alignment="3" min="-2" pref="93" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace pref="40" max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="textoComprarCeldas">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comprar Celdas"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonComprarCeldas">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Compar Celda : 15 Creditos"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonComprarCeldasActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoComprarPlantas">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comprar Plantas"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonComprarPlantas">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Plantas Disponibles"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonComprarPlantasActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoVenderPlantas">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Vender productos de Plantas"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonVenderPlantas">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Vender Articulos de Plantas"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonVenderPlantasActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoComprarAbonos">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comprar Abonos"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonComprarAbonos">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Abonos Disponibles"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonComprarAbonosActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoVenderProductosSubmarinos">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Vender de 10 en 10 (1 credito por unidad)"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonVenderProductosSumbarinos">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Vender Productos Submarinos"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonVenderProductosSumbarinosActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoComprarCrias">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comprar Crias de Animales"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonComprarCrias">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Crias Disponibles"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonComprarCriasActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoVentasAnimales">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Vender productos de Animales"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonVentasAnimales">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Vender Articulos de Animales"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonVentasAnimalesActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="textoComprarComidaAnimales">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="30" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comprar Comida Para Animales"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonComprarComidaAnimales">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="24" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comida Para Animales"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonComprarComidaAnimalesActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="botonComprarExtractores">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Liberation Sans" size="18" style="0"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Comprar Extractores (200 creditos)"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="botonComprarExtractoresActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>

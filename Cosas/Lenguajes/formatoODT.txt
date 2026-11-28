@@ -1,0 +1,42 @@
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class AutomataGraphviz {
+
+    public static void main(String[] args) throws IOException {
+
+        String dot = """
+            digraph Automata {
+                rankdir=LR;
+
+                node [shape=circle];
+
+                inicio [shape=point];
+                q0 [label="q0"];
+                q1 [shape=doublecircle, label="q1"];
+
+                inicio -> q0;
+                q0 -> q1 [label="a"];
+                q1 -> q1 [label="b"];
+            }
+            """;
+
+        try (FileWriter writer = new FileWriter("automata.dot")) {
+            writer.write(dot);
+        }
+    }
+}
+
+
+//necesario para crear la imagen desde java
+ProcessBuilder pb = new ProcessBuilder(
+    "dot",
+    "-Tpng",
+    "automata.dot",
+    "-o",
+    "automata.png"
+);
+
+Process proceso = pb.start();
+proceso.waitFor();
+

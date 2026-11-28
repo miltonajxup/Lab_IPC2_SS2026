@@ -1,0 +1,73 @@
+/* You can add global styles to this file, and also import other style files */
+.titulo {
+    background-color: rgb(60, 129, 220);
+    margin-bottom: 50px;
+    color: white;
+}
+
+.t25 {
+    font-size: 25px !important;
+}
+
+.t20 {
+    font-size: 20px !important;
+}
+
+.activo {
+    background-color: rgb(62, 220, 67) !important;
+    color: black !important;
+    font-size: 20px !important;
+}
+
+.desactivado {
+    background-color: rgb(221, 67, 15) !important;
+    font-size: 20px !important;
+}
+
+input {
+    display: block;
+}
+
+.eleccion {
+    background-color: #0099ff !important;
+    color: white !important;
+}
+
+.btn-del {
+    display: inline;
+}
+
+.bg-gray {
+    background-color: rgb(168, 163, 163);
+}
+
+th {
+    padding: 5px;
+    border: 1px solid black !important;
+    background-color: rgb(193, 189, 189);
+}
+
+td {
+    padding: 5px;
+}
+
+td {
+    border: 1px solid black !important;
+}
+
+.fin {
+    margin-bottom: 150px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.bloque {
+    max-height: 100px;
+    overflow: auto;
+}
+
+.tn {
+    color: #ff7803;
+}
